@@ -3,53 +3,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Favourite Things - Suraj Kumar Mohanty</title>
+    <title>My Portfolio - Suraj Kumar Mohanty</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
-    <nav>
-        <a href="./index.html">Home</a> |
-        <a href="./gallery.html">Gallery</a> |
-        <a href="./about.html">About</a> |
-        <a href="./contact.html">Contact</a>
-    </nav>
-    <hr>
+    <table class="main-container" width="920" align="center" cellpadding="12" cellspacing="12">
+        <!-- Header & Navigation -->
+        <tr>
+            <td colspan="2">
+                <header>
+                    <table width="100%" cellpadding="10">
+                        <tr>
+                            <td>
+                                <h1><font color="#ffffff">My Portfolio</font></h1>
+                            </td>
+                            <td align="right">
+                                <nav>
+                                    <a href="#home">&nbsp;&nbsp;Home&nbsp;&nbsp;</a>
+                                    <a href="#about">&nbsp;&nbsp;About&nbsp;&nbsp;</a>
+                                    <a href="#skills">&nbsp;&nbsp;Skills&nbsp;&nbsp;</a>
+                                    <a href="#hobbies">&nbsp;&nbsp;Hobbies&nbsp;&nbsp;</a>
+                                    <a href="#contact">&nbsp;&nbsp;Contact&nbsp;&nbsp;</a>
+                                </nav>
+                            </td>
+                        </tr>
+                    </table>
+                </header>
+            </td>
+        </tr>
 
-    <h1>Welcome to My Favourite Things</h1>
-    <h2>About Me</h2>
-    <p>
-        Hello! My name is <b>Suraj Kumar Mohanty</b>, and I am from <b>Indravati, Nabarangpur District, Odisha</b>. Currently, I am pursuing my Diploma in Computer Science and Engineering at <b>Gandhi Institute of Excellent Technocrats (GIET), Gangapatna, Bhubaneswar</b>, where I also completed my summer internship in <b>Python Full Stack Development at Qlith Innovation</b>.
-    </p>
-    <p>
-        I am passionate about full-stack web development, mobile applications, and AI voice assistants. Working with technologies like <b>HTML, CSS, JavaScript, React, Vite, Node.js, Express, Python, Capacitor, and Jetpack Compose</b>, I have built several projects including <b>GARUDA</b> (my AI assistant and mobile companion app), <b>EDUVERSE</b>, <b>Green Earth</b>, and <b>Coffee House</b>. You can explore my work on my <a href="https://personal-portfolio-surajmohanty.vercel.app/" target="_blank">Personal Portfolio</a>. In my free time, I enjoy watching meaningful films like <i>The Kashmir Files</i> and <i>RRR</i>, TV shows like <i>Taarak Mehta Ka Ooltah Chashmah</i> and <i>CID</i>, hacking-related videos, TV shows like <i>Taarak Mehta Ka Ooltah Chashmah</i> and <i>CID</i>, hacking-related videos, listening to Lord Shiva devotional songs on Spotify, and having Aloo Paratha.
-    </p>
-    <hr>
+        <!-- About Me Section -->
+        <tr>
+            <td colspan="2">
+                <main id="home">
+                    <section id="about" class="about-section">
+                        <table width="100%" cellpadding="14">
+                            <tr>
+                                <td width="190" align="center" valign="middle">
+                                    <img class="profile-img" src="./assets/profile.jpg" alt="Suraj Kumar Mohanty" width="160" height="175">
+                                </td>
+                                <td valign="top">
+                                    <h2>About Me</h2>
+                                    <p>
+                                        Hello! I'm <b>Suraj Kumar Mohanty</b> from <b>Indravati, Nabarangpur District, Odisha</b>. I am pursuing a Diploma in Computer Science and Engineering at <b>Gandhi Institute of Excellent Technocrats (GIET), Gangapatna, Bhubaneswar</b>, and completed my summer internship in <b>Python Full Stack Development at Qlith Innovation</b>.
+                                    </p>
+                                    <p>
+                                        I am passionate about building full-stack web applications and AI voice assistants like <b>GARUDA</b>, <b>EDUVERSE</b>, <b>Green Earth</b>, and <b>Coffee House</b>. In my free time, I love writing <b>Shayari</b>, watching meaningful films like <i>The Kashmir Files</i> and <i>RRR</i>, TV shows like <i>Taarak Mehta Ka Ooltah Chashmah</i> and <i>CID</i>, hacking-related videos, and listening to Lord Shiva devotional songs on Spotify.
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </section>
+                </main>
+            </td>
+        </tr>
 
-    <h2>My Favourite Websites</h2>
-    <ul>
-        <li><a href="https://personal-portfolio-surajmohanty.vercel.app/" target="_blank">My Personal Portfolio</a></li>
-        <li><a href="https://github.com/mohantysuraj925-star" target="_blank">My GitHub Profile</a></li>
-        <li><a href="https://www.youtube.com" target="_blank">YouTube</a></li>
-        <li><a href="https://open.spotify.com" target="_blank">Spotify</a></li>
-        <li><a href="https://www.google.com" target="_blank">Google</a></li>
-    </ul>
-    <hr>
+        <!-- Skills & Hobbies Row -->
+        <tr>
+            <!-- Skills Section -->
+            <td width="46%" valign="top">
+                <section id="skills" class="skills-section">
+                    <table width="100%" cellpadding="12">
+                        <tr>
+                            <td>
+                                <h2>Skills</h2>
+                                <table cellpadding="6" cellspacing="4">
+                                    <tr>
+                                        <td class="badge-box">&nbsp;HTML5&nbsp;</td>
+                                        <td class="badge-box">&nbsp;CSS3&nbsp;</td>
+                                        <td class="badge-box">&nbsp;JavaScript&nbsp;</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="badge-box">&nbsp;React &amp; Vite&nbsp;</td>
+                                        <td class="badge-box">&nbsp;Node &amp; Express&nbsp;</td>
+                                        <td class="badge-box">&nbsp;Python&nbsp;</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="badge-box">&nbsp;Git &amp; GitHub&nbsp;</td>
+                                        <td class="badge-box">&nbsp;Full Stack Dev&nbsp;</td>
+                                        <td class="badge-box">&nbsp;AI Assistants&nbsp;</td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </section>
+            </td>
 
-    <h2>Download My Favourite Images</h2>
-    <p>Click on any image below to download it:</p>
+            <!-- Hobbies Section -->
+            <td width="54%" valign="top">
+                <section id="hobbies" class="hobbies-section">
+                    <table width="100%" cellpadding="12">
+                        <tr>
+                            <td>
+                                <h2>Hobbies</h2>
+                                <table width="100%" cellpadding="8" cellspacing="4">
+                                    <tr align="center">
+                                        <td class="badge-box">&#9997;&#65039;<br><b>Shayari</b></td>
+                                        <td class="badge-box">&#128187;<br><b>Coding</b></td>
+                                        <td class="badge-box">&#127925;<br><b>Music</b></td>
+                                        <td class="badge-box">&#127916;<br><b>Movies</b></td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </section>
+            </td>
+        </tr>
 
-    <a href="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600" download="Indravati-Nature.jpg" target="_blank">
-        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=300" alt="Nature Landscape" width="200" title="Click to download Nature image">
-    </a>
+        <!-- Contact Me Section -->
+        <tr>
+            <td colspan="2">
+                <section id="contact" class="contact-section">
+                    <table width="100%" cellpadding="14">
+                        <tr>
+                            <td width="32%" valign="middle" align="center">
+                                <h2>Contact Me</h2>
+                                <p><b>Email:</b><br>mohantysuraj925@gmail.com</p>
+                                <p><b>GitHub:</b><br>mohantysuraj925-star</p>
+                            </td>
+                            <td width="68%">
+                                <form>
+                                    <table width="100%" cellpadding="6">
+                                        <tr>
+                                            <td><input type="text" placeholder="Your Name" size="26" required></td>
+                                            <td><input type="email" placeholder="Your Email" size="26" required></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2"><input type="text" placeholder="Subject" size="58" required></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2"><textarea rows="3" cols="56" placeholder="Your Message" required></textarea></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">
+                                                <button type="submit"><font color="#ffffff">&nbsp;&nbsp;Send Message&nbsp;&nbsp;</font></button>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </form>
+                            </td>
+                        </tr>
+                    </table>
+                </section>
+            </td>
+        </tr>
 
-    <a href="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" download="AI-Tech.jpg" target="_blank">
-        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=300" alt="AI Technology" width="200" title="Click to download Technology image">
-    </a>
-
-    <a href="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" download="FullStack-Coding.jpg" target="_blank">
-        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=300" alt="Laptop Coding" width="200" title="Click to download Coding image">
-    </a>
+        <!-- Footer Section -->
+        <tr>
+            <td colspan="2">
+                <footer>
+                    <table width="100%" cellpadding="10">
+                        <tr>
+                            <td align="center">
+                                &copy; 2026 Suraj Kumar Mohanty. All Rights Reserved.
+                            </td>
+                        </tr>
+                    </table>
+                </footer>
+            </td>
+        </tr>
+    </table>
 
 </body>
 </html>
-
